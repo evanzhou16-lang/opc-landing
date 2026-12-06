@@ -1,7 +1,7 @@
 {
-  "BRAND": "Studio Name",
-  "EMAIL": "hello@example.com",
-  "BOOKING_URL": "https://example.com/book-a-call",
+  "BRAND": "Made Week",
+  "EMAIL": "gvvwyc2x@mail.grokbot.com",
+  "BOOKING_URL": "mailto:gvvwyc2x@mail.grokbot.com?subject=Book%20a%2015-minute%20call&body=Hi%2C%0A%0AI%27d%20like%20to%20book%20a%2015-minute%20call%20about%20a%20Made%20Week%20website.%0A%0AStudio%20name%3A%0AArea%3A%0AGood%20times%20to%20talk%3A%0A",
   "DEMO_LASH_URL": "https://evanzhou16-lang.github.io/opc-demo-lash/",
   "DEMO_CLINIC_URL": "https://evanzhou16-lang.github.io/opc-demo-aesthetics/",
   "SITE_URL": "https://evanzhou16-lang.github.io/opc-landing/"

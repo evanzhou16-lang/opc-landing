@@ -1,3 +1,3 @@
-# OPC landing page (placeholder brand: "Studio Name")
+# Made Week landing page
 Edit `config.json` (BRAND, EMAIL, BOOKING_URL, DEMO_*_URL, SITE_URL), then `python3 build.py` to regenerate `index.html`. Source: `src/index.template.html`.
-Screenshots: `python3 shot.py` (Playwright + Chrome). TODOs are marked in the template with `TODO` comments.
+Screenshots and `og.png`: `python3 shot.py` (Playwright + Chrome).
